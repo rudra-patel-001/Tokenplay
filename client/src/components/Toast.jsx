@@ -30,13 +30,13 @@ export function ToastProvider({ children }) {
       {children}
       <div
         aria-live="polite"
-        className="fixed top-16 right-3 left-3 sm:left-auto sm:w-96 z-50 flex flex-col gap-2 pointer-events-none"
+        className="fixed left-1/2 top-16 z-50 flex w-[calc(100%-1.5rem)] max-w-[396px] -translate-x-1/2 flex-col gap-2 pointer-events-none"
       >
         {toasts.map((t) => {
           const styles = {
             success: 'border-emerald-500/40 bg-emerald-950/90 text-emerald-100',
             error: 'border-rose-500/40 bg-rose-950/90 text-rose-100',
-            info: 'border-brand-primary/40 bg-slate-900/95 text-slate-100',
+            info: 'border-orange-300/50 bg-orange-950/95 text-orange-50',
           };
           const Icon =
             t.type === 'success'

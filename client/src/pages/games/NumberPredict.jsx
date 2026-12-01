@@ -240,7 +240,7 @@ export default function NumberPredict() {
 
           {activeTickets.length > 0 && (
             <div className="p-3 rounded-xl bg-brand-primary/10 border border-brand-primary/30 text-xs space-y-1">
-              <p className="font-bold text-brand-primary dark:text-violet-300">
+              <p className="font-bold text-brand-primary dark:text-orange-300">
                 Active Entries This Round:
               </p>
               {activeTickets.map((t) => (
@@ -257,7 +257,7 @@ export default function NumberPredict() {
         <h2 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
           Previous Rounds (Last 10)
         </h2>
-        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
+        <div className="grid grid-cols-2 gap-2">
           {recentRounds.slice(0, 10).map((item) => (
             <div
               key={item.roundId}

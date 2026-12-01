@@ -32,10 +32,10 @@ const GAME_ICONS = {
   runner: Sparkles,
 };
 const GRADIENTS = [
-  'from-emerald-500 to-teal-700',
-  'from-amber-500 to-orange-600',
-  'from-violet-600 to-indigo-700',
-  'from-rose-500 to-orange-600',
+  'from-amber-400 to-orange-600',
+  'from-orange-400 to-red-500',
+  'from-yellow-400 to-orange-500',
+  'from-orange-500 to-rose-600',
 ];
 const FAVORITES_KEY = 'tp_game_favorites';
 const RECENT_KEY = 'tp_recent_games';
@@ -139,22 +139,22 @@ export default function Lobby() {
   };
 
   return (
-    <div className="mx-auto max-w-6xl space-y-8 px-4 py-6 sm:py-8">
-      <section className="relative isolate overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-slate-950 via-indigo-950 to-violet-950 p-5 text-white shadow-2xl shadow-indigo-950/20 sm:p-8 lg:p-10">
-        <div className="pointer-events-none absolute -right-20 -top-28 -z-10 h-80 w-80 rounded-full bg-violet-500/25 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-36 left-1/3 -z-10 h-80 w-80 rounded-full bg-cyan-400/10 blur-3xl" />
-        <div className="grid items-center gap-6 min-[900px]:grid-cols-3 lg:gap-8">
-          <div className="min-[900px]:col-span-2">
-            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-violet-200 backdrop-blur">
+    <div className="mx-auto max-w-6xl space-y-6 px-4 py-5">
+      <section className="relative isolate overflow-hidden rounded-[2rem] border border-white/20 bg-gradient-to-br from-[#dd5f18] via-orange-600 to-[#ff9a22] p-5 text-white shadow-2xl shadow-orange-950/20">
+        <div className="pointer-events-none absolute -right-20 -top-28 -z-10 h-80 w-80 rounded-full bg-amber-300/25 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-36 left-1/3 -z-10 h-80 w-80 rounded-full bg-orange-200/20 blur-3xl" />
+        <div className="grid items-center gap-6">
+          <div>
+            <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-amber-100 backdrop-blur">
               <Sparkles className="h-3.5 w-3.5 text-amber-300" />
               TokenPlay · Skill Arcade
             </div>
             <p className="mt-5 text-sm text-slate-300">
               Welcome back, <span className="font-semibold text-white">{user?.name}</span>
             </p>
-            <h1 className="mt-2 max-w-xl text-3xl font-black leading-tight tracking-tight sm:text-4xl lg:text-5xl">
+            <h1 className="mt-2 max-w-xl text-3xl font-black leading-tight tracking-tight">
               Play smart.
-              <span className="block bg-gradient-to-r from-amber-200 via-orange-300 to-rose-300 bg-clip-text text-transparent">
+              <span className="block bg-gradient-to-r from-yellow-100 via-amber-200 to-orange-100 bg-clip-text text-transparent">
                 Earn by skill.
               </span>
             </h1>
@@ -171,7 +171,7 @@ export default function Lobby() {
                   <span className="font-bold tabular-nums">{balance.toLocaleString()} tokens</span>
                 </span>
               </div>
-              <a href="#game-library" className="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-bold text-indigo-950 transition hover:bg-violet-100">
+              <a href="#game-library" className="inline-flex items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm font-bold text-orange-800 transition hover:bg-orange-50">
                 Explore games <Gamepad2 className="h-4 w-4" />
               </a>
             </div>
@@ -180,7 +180,7 @@ export default function Lobby() {
             </p>
           </div>
 
-          <section id="daily-bonus" className="relative overflow-hidden rounded-3xl border border-white/15 bg-white/[0.08] p-5 shadow-xl backdrop-blur-md sm:p-6">
+          <section id="daily-bonus" className="relative overflow-hidden rounded-3xl border border-orange-100 bg-white p-5 text-slate-800 shadow-xl">
             <div className="absolute -right-5 -top-7 h-28 w-28 rounded-full bg-amber-300/10 blur-xl" />
             <div className="relative flex items-start justify-between gap-4">
               <div>
@@ -188,21 +188,21 @@ export default function Lobby() {
                   <Sparkles className="h-5 w-5" />
                 </span>
                 <h2 className="mt-4 text-xl font-extrabold">Your daily bonus</h2>
-                <p className="mt-1 text-sm text-slate-300">A little boost for today&apos;s next challenge.</p>
+                <p className="mt-1 text-sm text-slate-500">A little boost for today&apos;s next challenge.</p>
               </div>
-              <span className="rounded-full border border-amber-200/20 bg-amber-200/10 px-3 py-1 text-xs font-bold text-amber-200">
+              <span className="rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-bold text-orange-600">
                 +100
               </span>
             </div>
-            <div className="relative mt-5 flex items-center justify-between rounded-2xl border border-white/10 bg-slate-950/30 px-4 py-3">
-              <span className="text-xs text-slate-300">Claim once every 24 hours</span>
-              <span className="text-xs font-semibold text-emerald-300">{bonus?.available ? 'Ready to claim' : 'Free refill'}</span>
+            <div className="relative mt-5 flex items-center justify-between rounded-2xl border border-orange-100 bg-orange-50 px-4 py-3">
+              <span className="text-xs text-slate-600">Claim once every 24 hours</span>
+              <span className="text-xs font-semibold text-emerald-600">{bonus?.available ? 'Ready to claim' : 'Free refill'}</span>
             </div>
             <button
               type="button"
               onClick={claimBonus}
               disabled={bonusLoading || loading || (bonus && !bonus.available)}
-              className="relative mt-3 w-full rounded-2xl bg-gradient-to-r from-amber-300 to-orange-400 px-4 py-3 text-sm font-extrabold text-slate-950 shadow-lg shadow-orange-950/20 transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60"
+              className="relative mt-3 w-full rounded-2xl bg-gradient-to-r from-amber-400 to-orange-500 px-4 py-3 text-sm font-extrabold text-white shadow-lg shadow-orange-950/20 transition hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-60"
             >
               {bonusLoading ? 'Claiming…' : bonus?.available ? 'Claim 100 free tokens' : bonus?.nextClaimAt ? `Available in ${formatRemaining(bonus.nextClaimAt, now)}` : 'Checking bonus…'}
             </button>
@@ -211,13 +211,13 @@ export default function Lobby() {
       </section>
 
       <section id="game-library" aria-labelledby="games-heading" className="scroll-mt-24 space-y-5">
-        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+        <div className="flex flex-col gap-4">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-primary dark:text-violet-300">Choose your challenge</p>
-            <h2 id="games-heading" className="mt-1 text-2xl font-extrabold tracking-tight sm:text-3xl">Skill Games</h2>
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-primary dark:text-orange-300">Choose your challenge</p>
+            <h2 id="games-heading" className="mt-1 text-2xl font-extrabold tracking-tight">Skill Games</h2>
             <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Eight original games. 20 tokens to enter, or practice free.</p>
           </div>
-          <label className="relative w-full md:max-w-sm">
+          <label className="relative w-full">
             <Search className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               value={search}
@@ -239,9 +239,9 @@ export default function Lobby() {
                 {label}
               </button>
             ))}
-            <span className="mx-1 hidden h-6 w-px bg-slate-300 dark:bg-slate-700 sm:block" />
+            <span className="mx-1 h-6 w-px bg-orange-200" />
             {categories.map((item) => (
-              <button key={item} type="button" onClick={() => setCategory(item)} className={`rounded-full px-3.5 py-2 text-xs font-semibold transition ${category === item ? 'bg-brand-primary/10 text-brand-primary ring-1 ring-brand-primary/20 dark:text-violet-300' : 'text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'}`}>
+              <button key={item} type="button" onClick={() => setCategory(item)} className={`rounded-full px-3.5 py-2 text-xs font-semibold transition ${category === item ? 'bg-brand-primary/10 text-brand-primary ring-1 ring-brand-primary/20 dark:text-orange-300' : 'text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'}`}>
                 {item}
               </button>
             ))}
@@ -252,7 +252,7 @@ export default function Lobby() {
         </div>
 
         {filteredGames.length ? (
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 min-[900px]:grid-cols-3 xl:grid-cols-4">
+          <div className="grid grid-cols-1 gap-4">
             {filteredGames.map((game, index) => (
               <GameCard
                 key={game.id}

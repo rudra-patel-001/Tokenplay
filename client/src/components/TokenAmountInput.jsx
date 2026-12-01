@@ -52,7 +52,7 @@ export default function TokenAmountInput({
             type="button"
             disabled={disabled || balance <= 0}
             onClick={() => handleChip(chip)}
-            className="py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-surface-darkElevated hover:border-brand-primary hover:text-brand-primary dark:hover:text-violet-300 transition-colors disabled:opacity-40 focus:outline-none focus:ring-2 focus:ring-brand-primary"
+            className="py-2 rounded-xl text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-surface-darkElevated hover:border-brand-primary hover:text-brand-primary dark:hover:text-orange-300 transition-colors disabled:opacity-40 focus:outline-none focus:ring-2 focus:ring-brand-primary"
           >
             {chip === 'MAX' ? 'MAX' : `+${chip}`}
           </button>

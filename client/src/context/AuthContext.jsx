@@ -7,7 +7,7 @@ const AuthContext = createContext(null);
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [initializing, setInitializing] = useState(true);
-  const [theme, setTheme] = useState(() => sessionStorage.getItem('tp_theme') || 'dark');
+  const [theme, setTheme] = useState(() => sessionStorage.getItem('tp_theme_orange') || 'light');
   const [soundEnabled, setSoundEnabled] = useState(false);
 
   useEffect(() => {
@@ -17,7 +17,7 @@ export function AuthProvider({ children }) {
     } else {
       root.classList.remove('dark');
     }
-    sessionStorage.setItem('tp_theme', theme);
+    sessionStorage.setItem('tp_theme_orange', theme);
   }, [theme]);
 
   const toggleTheme = useCallback(() => {

@@ -16,7 +16,7 @@ export default function GameCard({
   onPlay,
 }) {
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-violet-950/10 dark:border-slate-800 dark:bg-surface-darkCard">
+    <article className="group relative flex flex-col overflow-hidden rounded-3xl border border-orange-200/80 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-orange-950/10 dark:border-orange-900 dark:bg-orange-950">
       <div className={`relative h-32 overflow-hidden bg-gradient-to-br ${gradient}`}>
         <div className="absolute -right-7 -top-10 h-36 w-36 rounded-full border-[18px] border-white/10" />
         <div className="absolute -bottom-12 left-20 h-32 w-32 rounded-full bg-white/10 blur-xl" />
@@ -45,7 +45,7 @@ export default function GameCard({
       </div>
       <div className="flex flex-1 flex-col p-4">
         <div className="mb-2 flex items-center justify-between gap-2">
-          <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-brand-primary dark:text-violet-300">
+          <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-brand-primary dark:text-orange-300">
             {category}
           </span>
           {minSeconds && <span className="text-[10px] text-slate-500">{minSeconds}s min</span>}

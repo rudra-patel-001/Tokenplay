@@ -1,4 +1,4 @@
-import { BrowserRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom';
+import { BrowserRouter, Navigate, Outlet, Route, Routes, useLocation } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { WalletProvider } from './context/WalletContext';
 import Navbar from './components/Navbar';
@@ -17,14 +17,18 @@ import GameShell from './games/GameShell';
 
 function AppLayout() {
   const { isAuthenticated } = useAuth();
+  const { pathname } = useLocation();
+  const isEarnPage = pathname === '/referral';
 
   return (
-    <div className="min-h-screen">
-      <Navbar />
-      <main className={isAuthenticated ? 'pb-20 md:pb-8' : ''}>
-        <Outlet />
-      </main>
-      {isAuthenticated && <BottomNav />}
+    <div className="min-h-screen bg-[#f36b12]">
+      <div className="mx-auto min-h-screen w-full max-w-[420px] bg-gradient-to-b from-[#ff8c1f] via-[#f97816] to-[#f35d0b] shadow-2xl shadow-orange-950/20">
+        {!isEarnPage && <Navbar />}
+        <main className={isAuthenticated && !isEarnPage ? 'pb-20' : ''}>
+          <Outlet />
+        </main>
+        {isAuthenticated && <BottomNav />}
+      </div>
     </div>
   );
 }

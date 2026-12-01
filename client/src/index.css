@@ -4,7 +4,7 @@
 
 @layer utilities {
   .glass-card {
-    @apply bg-white/90 dark:bg-surface-darkCard/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 rounded-2xl shadow-sm;
+    @apply rounded-2xl border border-orange-200/80 bg-white/95 shadow-sm dark:border-orange-800/80 dark:bg-orange-950/90;
   }
 
   .pause-on-hover:hover {

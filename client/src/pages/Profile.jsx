@@ -127,7 +127,7 @@ export default function Profile() {
   };
 
   return (
-    <div className="max-w-lg mx-auto px-3 sm:px-4 py-5 space-y-4">
+    <div className="max-w-lg mx-auto px-3 py-5 space-y-4">
       <section className="overflow-hidden rounded-[22px] bg-gradient-to-br from-amber-400 via-orange-400 to-orange-500 text-white shadow-lg">
         <div className="flex items-start justify-between gap-3 px-5 pt-5 pb-5">
           <div className="flex items-center gap-3 min-w-0">
@@ -162,7 +162,7 @@ export default function Profile() {
                 {Number(balance).toLocaleString('en-IN')} <span className="text-sm">tokens</span>
               </p>
             </div>
-            <div className="flex items-center gap-6 sm:gap-8">
+            <div className="flex items-center gap-4">
               <Link to="/lobby#daily-bonus" className="flex flex-col items-center gap-1 text-xs font-medium">
                 <span className="w-11 h-11 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center">
                   <Gift className="w-6 h-6" />
@@ -184,12 +184,12 @@ export default function Profile() {
         <div
           role="dialog"
           aria-modal="true"
-          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/60 p-0 sm:p-4"
+          className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 p-0"
           onMouseDown={(event) => {
             if (event.target === event.currentTarget) setActivePanel(null);
           }}
         >
-          <div className="w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl bg-white dark:bg-surface-darkCard border border-slate-200 dark:border-slate-700 p-5 shadow-2xl">
+          <div className="w-full max-w-[420px] rounded-t-3xl border border-slate-200 bg-white p-5 shadow-2xl dark:border-slate-700 dark:bg-surface-darkCard">
             <div className="flex items-center justify-between gap-3 mb-4">
               <h2 className="text-lg font-bold">
                 {activePanel === 'name' && 'Edit Profile Name'}

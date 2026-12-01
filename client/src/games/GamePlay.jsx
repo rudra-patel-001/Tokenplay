@@ -202,7 +202,7 @@ function MemoryMatch({ onComplete }) {
         {cards.map((card, index) => {
           const visible = open.includes(index) || matched.includes(index);
           return (
-            <button key={index} onClick={() => choose(index)} className={`aspect-square rounded-xl text-lg font-bold ${visible ? 'bg-violet-500 text-white' : 'bg-slate-200 dark:bg-slate-700'}`}>
+            <button key={index} onClick={() => choose(index)} className={`aspect-square rounded-xl text-lg font-bold ${visible ? 'bg-brand-primary text-white' : 'bg-slate-200 dark:bg-slate-700'}`}>
               {visible ? card + 1 : '?'}
             </button>
           );

@@ -43,7 +43,7 @@ export default function Login() {
     <div className="max-w-md mx-auto px-4 py-8">
       <div className="glass-card p-6 space-y-6">
         <div className="text-center space-y-1.5">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-primary/15 text-brand-primary dark:text-violet-300">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-primary/15 text-brand-primary dark:text-orange-300">
             <Sparkles className="w-3.5 h-3.5" /> Free Virtual Arcade
           </span>
           <h1 className="text-2xl font-bold text-slate-900 dark:text-white">Sign in to TokenPlay</h1>

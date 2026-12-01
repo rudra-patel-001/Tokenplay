@@ -116,7 +116,7 @@ export default function GameShell() {
         <ArrowLeft className="w-4 h-4" /> All games
       </Link>
 
-      <section className="glass-card p-5 sm:p-6 space-y-5">
+      <section className="glass-card p-5 space-y-5">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <p className="text-xs uppercase tracking-wider text-brand-primary font-bold">{game.category}</p>
@@ -163,7 +163,7 @@ export default function GameShell() {
                 <p className="font-semibold">Not enough tokens to start.</p>
                 <div className="mt-2 flex gap-4 text-brand-primary">
                   <Link to="/lobby#daily-bonus" className="underline">Daily Bonus</Link>
-                  <Link to="/referral" className="underline">Referral</Link>
+                  <Link to="/referral" className="underline">Earn</Link>
                 </div>
               </div>
             )}

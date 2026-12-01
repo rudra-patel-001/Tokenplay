@@ -6,10 +6,10 @@ export default {
     extend: {
       colors: {
         brand: {
-          primary: '#7C3AED',
-          primaryHover: '#6D28D9',
-          accent: '#F59E0B',
-          accentHover: '#D97706',
+          primary: '#F97316',
+          primaryHover: '#EA580C',
+          accent: '#FBBF24',
+          accentHover: '#F59E0B',
         },
         surface: {
           dark: '#0B0F19',
@@ -25,7 +25,7 @@ export default {
         pill: '9999px',
       },
       boxShadow: {
-        glow: '0 0 24px -4px rgba(124, 58, 237, 0.35)',
+        glow: '0 0 24px -4px rgba(249, 115, 22, 0.35)',
         amberGlow: '0 0 20px -4px rgba(245, 158, 11, 0.35)',
       },
       keyframes: {
